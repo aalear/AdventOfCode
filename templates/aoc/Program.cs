@@ -1,0 +1,1 @@
+﻿var input = File.ReadAllLines("NewDay.txt");
